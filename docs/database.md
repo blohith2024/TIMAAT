@@ -9,10 +9,6 @@
 * To install the database schema execute the sql-file [fipop.sql](../src/main/resources/database/fipop.sql)
 * The default application username and password are admin/admin
 
-## Update
-* Create a dump of the current database as backup
-* Execute the sql-file [db_update.sql](../src/main/resources/database/db_update.sql) 
-
 ## Versioning
 The current version of the database schemas can be read from the `db_version` table. This table has existed since TIMAAT version >= 0.14.x.
 The versioning of the database schema follows the following pattern:
